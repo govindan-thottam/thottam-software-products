@@ -1,0 +1,78 @@
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Orange pixel pattern in top right -->
+  <g>
+    <rect x="290" y="15" width="8" height="8" fill="#fb923c"/>
+    <rect x="300" y="15" width="8" height="8" fill="#fb923c"/>
+    <rect x="310" y="15" width="8" height="8" fill="#fb923c"/>
+    <rect x="320" y="15" width="8" height="8" fill="#fb923c"/>
+    <rect x="330" y="15" width="8" height="8" fill="#f97316"/>
+    <rect x="340" y="15" width="8" height="8" fill="#f97316"/>
+    <rect x="350" y="15" width="8" height="8" fill="#ea580c"/>
+    
+    <rect x="300" y="25" width="8" height="8" fill="#fb923c"/>
+    <rect x="310" y="25" width="8" height="8" fill="#fb923c"/>
+    <rect x="320" y="25" width="8" height="8" fill="#f97316"/>
+    <rect x="330" y="25" width="8" height="8" fill="#f97316"/>
+    <rect x="340" y="25" width="8" height="8" fill="#ea580c"/>
+    <rect x="350" y="25" width="8" height="8" fill="#ea580c"/>
+    
+    <rect x="310" y="35" width="8" height="8" fill="#f97316"/>
+    <rect x="320" y="35" width="8" height="8" fill="#f97316"/>
+    <rect x="330" y="35" width="8" height="8" fill="#ea580c"/>
+    <rect x="340" y="35" width="8" height="8" fill="#ea580c"/>
+  </g>
+  
+  <!-- Main TSP Letters -->
+  <g>
+    <!-- T -->
+    <path d="M30 50 L100 50 L100 65 L70 65 L70 130 L60 130 L60 65 L30 65 Z" fill="url(#blueGradient)"/>
+    
+    <!-- S -->
+    <path d="M120 50 C120 45 125 40 135 40 L155 40 C165 40 170 45 170 50 L170 65 C170 70 165 75 155 75 L145 75 C140 75 135 80 135 85 L135 95 C135 100 140 105 145 105 L155 105 C165 105 170 100 170 95 L170 130 C170 125 165 120 155 120 L135 120 C125 120 120 115 120 110 L120 95 C120 90 125 85 135 85 L145 85 C150 85 155 80 155 75 L155 65 C155 60 150 55 145 55 L135 55 C125 55 120 60 120 65 Z" fill="url(#tealGradient)"/>
+    
+    <!-- P -->
+    <path d="M190 50 L190 130 L200 130 L200 95 L220 95 C230 95 235 90 235 85 L235 60 C235 55 230 50 220 50 Z M200 60 L220 60 C225 60 225 65 225 65 L225 85 C225 85 225 85 220 85 L200 85 Z" fill="url(#greenGradient)"/>
+  </g>
+  
+  <!-- Swoosh design -->
+  <path d="M250 60 Q320 40 380 80 Q350 100 290 90 Q270 85 250 60" fill="url(#swooshGradient)" opacity="0.8"/>
+  <path d="M260 90 Q330 70 390 110 Q360 130 300 120 Q280 115 260 90" fill="url(#swooshGradient2)" opacity="0.6"/>
+  <path d="M270 120 Q340 100 400 140 Q370 160 310 150 Q290 145 270 120" fill="url(#swooshGradient3)" opacity="0.4"/>
+  
+  <!-- Company Name -->
+  <text x="20" y="165" font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#64748b">THOTTAM SOFTWARE PRODUCTS</text>
+  
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e40af;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="tealGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#14b8a6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d9488;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="greenGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#22c55e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#16a34a;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="swooshGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#14b8a6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#22c55e;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="swooshGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d9488;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e40af;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="swooshGradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#16a34a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d9488;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>
